@@ -1,0 +1,28 @@
+A rows train/val/test 189762 101503 99754
+/usr/local/lib/python3.13/site-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (60) reached and the optimization hasn't converged yet.
+  warnings.warn(
+B rows train/val/test 189747 101498 99658
+/usr/local/lib/python3.13/site-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (60) reached and the optimization hasn't converged yet.
+  warnings.warn(
+      RMSE     MAE     R2  ...         model  horizon_h  skill_vs_persistence
+0   88.502  58.372 -0.130  ...   Persistence         24                -0.000
+1   80.074  57.893  0.075  ...   Climatology         24                 0.181
+2   80.724  51.151  0.060  ...         Ridge         24                 0.168
+3   90.988  56.981 -0.194  ...           MLP         24                -0.057
+4   79.661  49.779  0.084  ...  RandomForest         24                 0.190
+5   82.425  51.023  0.020  ...       XGBoost         24                 0.133
+6   88.496  58.349 -0.129  ...   Persistence         24                -0.000
+7   80.092  57.906  0.075  ...   Climatology         24                 0.181
+8   56.279  33.254  0.543  ...         Ridge         24                 0.596
+9   53.172  30.871  0.592  ...           MLP         24                 0.639
+10  53.576  31.916  0.586  ...  RandomForest         24                 0.633
+11  51.024  29.751  0.625  ...       XGBoost         24                 0.668
+
+[12 rows x 11 columns]
+{'q95_threshold': np.float64(245.0), 'bias_on_top5%': np.float64(-135.87946975535974), 'bias_on_rest': np.float64(-1.6421594205034433), 'recall>150_xgb': 0.5662425667265938, 'recall>150_persistence': 0.45235790347116583}
+    h  XGBoost_RMSE  Persistence_RMSE  XGBoost_R2  Persistence_R2
+0   1        18.617            19.448       0.950           0.945
+1   3        37.468            38.366       0.797           0.787
+2   6        53.948            54.837       0.579           0.565
+3  12        70.552            72.510       0.280           0.240
+4  24        82.783            88.502       0.011          -0.130

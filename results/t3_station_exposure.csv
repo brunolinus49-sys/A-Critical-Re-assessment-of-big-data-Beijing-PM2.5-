@@ -1,0 +1,13 @@
+station,mean,median,pct_days_gt75,pct_days_gt15,pct_days_gt150,region
+Dingling,65.7,46.3,31.6,82.4,9.3,North
+Huairou,69.5,50.6,35.0,88.2,10.2,North
+Changping,70.8,52.8,35.9,88.1,10.2,North
+Shunyi,79.1,59.7,40.8,91.1,13.0,North
+Tiantan,82.3,63.1,41.6,91.8,13.1,South
+Aotizhongxin,82.6,62.5,42.1,91.7,13.2,Central
+Guanyuan,82.9,64.0,42.6,92.4,12.9,Central
+Wanliu,83.2,64.6,42.8,92.0,13.2,Central
+Gucheng,83.6,65.5,42.9,92.3,13.0,Central
+Wanshouxigong,84.3,64.1,42.4,92.4,13.7,South
+Nongzhanguan,84.6,62.5,42.4,91.3,14.6,Central
+Dongsi,85.9,65.9,43.4,91.8,14.2,Central

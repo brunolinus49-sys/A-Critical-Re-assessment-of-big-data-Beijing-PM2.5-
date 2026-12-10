@@ -1,0 +1,11 @@
+method,basis,year,adj_level,simple_level,simple_change_%,adj_change_%,SE,p_one_sided
+kernel,seasonal-year,2014,86.855,82.309,-6.613,2.061,2.207,0.175
+kernel,seasonal-year,2015,78.356,74.485,-9.506,-9.786,1.582,0.0
+kernel,seasonal-year,2016,80.509,79.476,6.701,2.748,2.32,0.118
+kernel,calendar,2015,81.028,81.097,-6.567,-7.622,2.08,0.0
+kernel,calendar,2016,77.269,73.03,-9.947,-4.639,2.359,0.025
+gbm,seasonal-year,2014,86.711,82.309,-6.613,2.875,2.21,0.097
+gbm,seasonal-year,2015,77.574,74.485,-9.506,-10.537,1.816,0.0
+gbm,seasonal-year,2016,80.964,79.476,6.701,4.369,2.725,0.054
+gbm,calendar,2015,78.437,81.097,-6.567,-9.583,2.347,0.0
+gbm,calendar,2016,79.116,73.03,-9.947,0.866,2.712,0.375

@@ -1,0 +1,42 @@
+kernel done 74.1 s
+gbm done 74.3 s
+kernel boot 931
+gbm boot 1363
+   method          basis  year  ...  adj_change_%     SE  p_one_sided
+0  kernel  seasonal-year  2014  ...         2.061  2.207        0.175
+1  kernel  seasonal-year  2015  ...        -9.786  1.582        0.000
+2  kernel  seasonal-year  2016  ...         2.748  2.320        0.118
+3  kernel       calendar  2015  ...        -7.622  2.080        0.000
+4  kernel       calendar  2016  ...        -4.639  2.359        0.025
+5     gbm  seasonal-year  2014  ...         2.875  2.210        0.097
+6     gbm  seasonal-year  2015  ...       -10.537  1.816        0.000
+7     gbm  seasonal-year  2016  ...         4.369  2.725        0.054
+8     gbm       calendar  2015  ...        -9.583  2.347        0.000
+9     gbm       calendar  2016  ...         0.866  2.712        0.375
+
+[10 rows x 9 columns]
+          station  R2_random_5fold  R2_blocked_month_5fold
+0    Aotizhongxin            0.797                   0.539
+1       Changping            0.793                   0.526
+2        Dingling            0.791                   0.507
+3          Dongsi            0.807                   0.583
+4        Guanyuan            0.794                   0.538
+5         Gucheng            0.797                   0.554
+6         Huairou            0.790                   0.475
+7    Nongzhanguan            0.805                   0.593
+8          Shunyi            0.798                   0.586
+9         Tiantan            0.794                   0.553
+10         Wanliu            0.799                   0.514
+11  Wanshouxigong            0.787                   0.545
+      deweathered  observed  dew_change_%  obs_change_%
+sy                                                     
+2013        71.60     88.50           NaN           NaN
+2014        74.37     82.27          3.88         -7.04
+2015        68.66     74.42         -7.68         -9.55
+2016        65.41     79.20         -4.73          6.42
+      deweathered  observed  dew_change_%  obs_change_%
+date                                                   
+2014        74.15     87.04           NaN           NaN
+2015        70.37     80.90         -5.09         -7.06
+2016        65.10     72.96         -7.50         -9.82
+{'deweathered': {'theil_sen_slope_per_yr': np.float64(-2.7596718723646845), 'slope_lo95': np.float64(-3.6990708483341526), 'slope_hi95': np.float64(-1.5024023309459267), 'pct_per_yr': np.float64(-3.94157120552047), 'mk_test': 'decreasing', 'mk_p': np.float64(0.0005104273558065309)}, 'observed': {'theil_sen_slope_per_yr': np.float64(-3.406683948884589), 'slope_lo95': np.float64(-9.09062769536954), 'slope_hi95': np.float64(2.732362434867219), 'pct_per_yr': np.float64(-4.199019938519846), 'mk_test': 'no trend', 'mk_p': np.float64(0.09551696030594403)}}

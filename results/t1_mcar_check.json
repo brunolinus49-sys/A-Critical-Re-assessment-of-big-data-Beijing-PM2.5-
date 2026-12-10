@@ -1,0 +1,17 @@
+{
+  "TEMP": {
+    "mean_when_missing": 15.735354962996873,
+    "mean_when_observed": 13.492397059446622,
+    "mannwhitney_p": 9.90874774078382e-71
+  },
+  "DEWP": {
+    "mean_when_missing": 3.912451361867704,
+    "mean_when_observed": 2.4608150622532645,
+    "mannwhitney_p": 8.862245271641288e-20
+  },
+  "WSPM": {
+    "mean_when_missing": 1.8683451590753033,
+    "mean_when_observed": 1.7266193744306102,
+    "mannwhitney_p": 6.431734704515735e-31
+  }
+}

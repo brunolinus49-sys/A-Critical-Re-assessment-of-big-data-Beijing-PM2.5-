@@ -1,0 +1,46 @@
+{
+  "A: XGBoost vs Persistence": {
+    "DM_stat": -3.496435296039766,
+    "p_value": 0.0004717236627382418
+  },
+  "A: XGBoost vs Climatology": {
+    "DM_stat": 4.065777358838487,
+    "p_value": 4.790930367613968e-05
+  },
+  "A: XGBoost vs Ridge": {
+    "DM_stat": 2.4331993780680086,
+    "p_value": 0.01496780186969269
+  },
+  "A: XGBoost vs MLP": {
+    "DM_stat": -6.883409487497082,
+    "p_value": 5.878017133902038e-12
+  },
+  "A: XGBoost vs RandomForest": {
+    "DM_stat": 6.232021208198587,
+    "p_value": 4.622876414878431e-10
+  },
+  "B: XGBoost vs Persistence": {
+    "DM_stat": -21.70438564064496,
+    "p_value": 3.2562065322700726e-104
+  },
+  "B: XGBoost vs Climatology": {
+    "DM_stat": -23.10854517992894,
+    "p_value": 7.769719296026585e-118
+  },
+  "B: XGBoost vs Ridge": {
+    "DM_stat": -6.3960992874685045,
+    "p_value": 1.6009934125632398e-10
+  },
+  "B: XGBoost vs MLP": {
+    "DM_stat": -2.2322561071377054,
+    "p_value": 0.025600254162826377
+  },
+  "B: XGBoost vs RandomForest": {
+    "DM_stat": -7.455741167296531,
+    "p_value": 9.008409853831569e-14
+  },
+  "XGBoost B vs A (common rows)": {
+    "DM_stat": -18.346544141521857,
+    "p_value": 4.679170595669497e-75
+  }
+}

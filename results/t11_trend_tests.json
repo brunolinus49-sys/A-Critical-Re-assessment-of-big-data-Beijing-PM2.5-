@@ -1,0 +1,18 @@
+{
+  "deweathered": {
+    "theil_sen_slope_per_yr": -2.7596718723646845,
+    "slope_lo95": -3.6990708483341526,
+    "slope_hi95": -1.5024023309459267,
+    "pct_per_yr": -3.94157120552047,
+    "mk_test": "decreasing",
+    "mk_p": 0.0005104273558065309
+  },
+  "observed": {
+    "theil_sen_slope_per_yr": -3.406683948884589,
+    "slope_lo95": -9.09062769536954,
+    "slope_hi95": 2.732362434867219,
+    "pct_per_yr": -4.199019938519846,
+    "mk_test": "no trend",
+    "mk_p": 0.09551696030594403
+  }
+}
